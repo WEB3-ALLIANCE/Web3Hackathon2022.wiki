@@ -1,6 +1,6 @@
 **Welcome to the Web3Hackathon2022 wiki! We'll collect useful resources here for your reference.**
 
-### New dev for Web3:
+### New dev for Web3
 * https://www.useweb3.xyz
 * https://buildspace.so
 * https://github.com/bkrem/awesome-solidity
